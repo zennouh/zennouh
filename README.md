@@ -1,54 +1,85 @@
-# Hi, I'm Nouh Zennane 👋
+<div align="center">
 
-**Software developer working across backend and frontend.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=220&section=header&text=Nouh%20Zennane&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Nouh Zennane, Software Developer" />
 
-I build web applications and REST APIs with PHP, JavaScript/TypeScript, Python and Go.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=6366F1&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Nouh+%F0%9F%91%8B;Building+web+apps+and+REST+APIs;Backend+and+Frontend+development" alt="Hi there, I'm Nouh. I build web apps and REST APIs." />
+
+<br />
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nouh-zennane-202472350/)
+![Profile views](https://komarev.com/ghpvc/?username=zennouh&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+```ts
+const nouh = {
+  name: "Nouh Zennane",
+  role: "Software Developer",
+  backend: ["Symfony", "Laravel", "FastAPI", "NestJS", "Node.js"],
+  frontend: ["React"],
+  databases: ["PostgreSQL", "MySQL", "MongoDB"],
+  workflow: ["Git", "Docker", "CI/CD", "Agile/Scrum"],
+};
+```
 
 ## 🛠️ Tech Stack
 
-### Languages
+<div align="center">
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+**Languages**
 
-### Frameworks and Runtimes
+<img src="https://skillicons.dev/icons?i=php,js,ts,python,go,dart" alt="PHP, JavaScript, TypeScript, Python, Go, Dart" />
 
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+**Frameworks and Runtimes**
 
-### Databases
+<img src="https://skillicons.dev/icons?i=symfony,laravel,fastapi,nestjs,nodejs,react" alt="Symfony, Laravel, FastAPI, NestJS, Node.js, React" />
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+**Databases and Tools**
 
-### DevOps and Practices
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git" alt="PostgreSQL, MySQL, MongoDB, Docker, Git" />
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge)
-![Agile/Scrum](https://img.shields.io/badge/Agile%2FScrum-6DB33F?style=for-the-badge)
+**Practices**
+
+![CI/CD](https://img.shields.io/badge/CI%2FCD-6366F1?style=for-the-badge)
+![Agile/Scrum](https://img.shields.io/badge/Agile%2FScrum-06B6D4?style=for-the-badge)
+
+</div>
 
 ## 🚀 Featured Project
 
-### [NotifyMe](https://github.com/YOUR_USERNAME/NotifyMe)
+### 🔔 [NotifyMe](https://github.com/zennouh/NotifyMe)
 
-A REST API for real-time user notifications, built with Symfony, PostgreSQL and Redis.
+A REST API for real-time user notifications.
 
-- JWT authentication and ownership checks with Symfony voters
-- Async event processing with Symfony Messenger
-- Private real-time updates through Mercure (Server-Sent Events)
-- Functional tests with PHPUnit
+| Highlight | How it works |
+| --- | --- |
+| 🔐 Security | JWT authentication and ownership checks with Symfony voters |
+| ⚡ Async processing | Symfony Messenger with Redis |
+| 📡 Real time | Private updates through Mercure (Server-Sent Events) |
+| 🧪 Testing | Functional tests with PHPUnit |
 
-## 📫 Get in Touch
+`Symfony` `PHP` `PostgreSQL` `Redis` `Mercure` `Docker`
 
-- **Email:** YOUR_EMAIL
-- **LinkedIn:** [YOUR_NAME](https://www.linkedin.com/in/YOUR_LINKEDIN)
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zennouh&theme=tokyonight" width="100%" alt="Nouh's GitHub contribution summary" />
+
+<img src="https://streak-stats.demolab.com?user=zennouh&theme=tokyonight&hide_border=true" alt="Nouh's GitHub contribution streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for visiting! Feel free to reach out.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=100&section=footer" width="100%" alt="" />
+
+</div>
