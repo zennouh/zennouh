@@ -1,49 +1,85 @@
 <div align="center">
-<h1>Nouh Zennane</h1>
-<h3>Full Stack &amp; AI Developer</h3>
-<p>I build web applications, REST APIs and AI solutions —<br/>from microservices architecture to Machine Learning in production.</p>
-<p>
-<a href="https://www.linkedin.com/in/nouh-zennane-202472350/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&amp;logo=linkedin&amp;logoColor=F97316" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Marrakech%2C%20Morocco-111111?style=flat-square&amp;logo=googlemaps&amp;logoColor=F97316" alt="Marrakech, Morocco" />
-<img src="https://img.shields.io/badge/Open%20to-CDI%20%2F%20CDD-F97316?style=flat-square" alt="Open to CDI / CDD" />
-</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=220&section=header&text=Nouh%20Zennane&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Nouh Zennane, Software Developer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=6366F1&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Nouh+%F0%9F%91%8B;Building+web+apps+and+REST+APIs;Backend+and+Frontend+development" alt="Hi there, I'm Nouh. I build web apps and REST APIs." />
+
+<br />
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nouh-zennane-202472350/)
+![Profile views](https://komarev.com/ghpvc/?username=zennouh&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS)
+
 </div>
-<hr/>
-<h2>About</h2>
-<ul>
-<li>🎓 Training in <b>Web Development &amp; AI</b> at YouCode UM6P</li>
-<li>🧩 Focused on <b>modern web technologies</b>, <b>microservices</b> and <b>API design</b></li>
-<li>🤖 Bringing <b>Machine Learning</b> and <b>RAG</b> into real products</li>
-<li>🔭 Currently building <b>DroitMaroc</b>, a Moroccan legal assistant based on official sources</li>
-<li>💼 Looking for a <b>CDI / CDD</b> opportunity in <b>Marrakech</b></li>
-<li>🗣️ Arabic (native) · French · English</li>
-</ul>
-<h2>Tech Stack</h2>
-<p><b>Languages</b><br/><img src="https://skillicons.dev/icons?i=php,python,go,js,ts,c,dart" alt="PHP, Python, Golang, JavaScript, TypeScript, C, Dart" /></p>
-<p><b>Backend</b><br/><img src="https://skillicons.dev/icons?i=laravel,symfony,nodejs,nestjs,fastapi" alt="Laravel, Symfony, Node.js, NestJS, FastAPI" /></p>
-<p><b>Frontend &amp; Mobile</b><br/><img src="https://skillicons.dev/icons?i=react,tailwind,flutter" alt="React, Tailwind CSS, Flutter" /></p>
-<p><b>Data &amp; Machine Learning</b><br/>
-<img src="https://img.shields.io/badge/Pandas-111111?style=flat-square&amp;logo=pandas&amp;logoColor=F97316" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-111111?style=flat-square&amp;logo=numpy&amp;logoColor=F97316" alt="NumPy" />
-<img src="https://img.shields.io/badge/Matplotlib-111111?style=flat-square" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/Seaborn-111111?style=flat-square" alt="Seaborn" />
-<img src="https://img.shields.io/badge/Scikit--learn-111111?style=flat-square&amp;logo=scikitlearn&amp;logoColor=F97316" alt="Scikit-learn" />
-</p>
-<p><b>Databases</b><br/><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" alt="MySQL, PostgreSQL, MongoDB, Redis" /></p>
-<p><b>DevOps &amp; Tools</b><br/><img src="https://skillicons.dev/icons?i=docker,git,github,jira" alt="Docker, Git, GitHub, Jira" /><br/>
-<img src="https://img.shields.io/badge/CI%2FCD-111111?style=flat-square" alt="CI/CD" />
-<img src="https://img.shields.io/badge/UML-111111?style=flat-square" alt="UML" />
-<img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-111111?style=flat-square" alt="Agile / Scrum" />
-</p>
-<h2>Projects</h2>
-<p><b>🔔 NotifyMe</b> — Real-time notifications platform with JWT authentication, ownership checks (Symfony voters), async processing (Messenger + Redis), real-time updates (Mercure) and PHPUnit functional tests.<br/><code>Symfony</code> <code>PostgreSQL</code> <code>Redis</code> <code>Mercure</code> <code>Docker</code></p>
-<p><b>🌐 API Gateway &amp; Microservices</b> — API Gateway with route management via Redis, service discovery with Consul, and a Symfony REST API simulating communication between microservices.<br/><code>Golang</code> <code>Redis</code> <code>Consul</code> <code>Symfony</code></p>
-<p><b>💜 MomCare</b> — Platform supporting women in balancing professional and personal life: job search, babysitter booking, and a community space for exchange and mutual support.<br/><code>Symfony</code> <code>React</code> <code>Laravel</code> <code>NestJS</code></p>
-<p><b>🚚 SmartTawsile</b> — Smart delivery management system for Morocco: reliable parcel tracking, optimised driver assignment, and an intelligent chatbot for client communication.<br/><code>FastAPI</code> <code>AI Chatbot</code></p>
-<p><b>⚡ Smart Energy Forecasting</b> — System forecasting electricity consumption to anticipate energy needs and support better decision-making with Machine Learning and Azure cloud.<br/><code>Python</code> <code>Azure ML</code> <code>Machine Learning</code></p>
-<p><b>🧠 StudentHealth</b> — Data analysis and Machine Learning model identifying risk factors and predicting psychological risks among students.<br/><code>Python</code> <code>Scikit-learn</code> <code>Data Analysis</code></p>
-<p><b>⚖️ DroitMaroc</b> <i>(in progress)</i> — Moroccan legal assistant (RAG) answering in natural language from official legal sources, with references to the governing laws. It supports legal research; it does not replace a lawyer.<br/><code>Python</code> <code>RAG</code> <code>NLP</code> <code>Legal Tech</code></p>
-<hr/>
+
+---
+
+## 👨‍💻 About Me
+
+```ts
+const nouh = {
+  name: "Nouh Zennane",
+  role: "Software Developer",
+  backend: ["Symfony", "Laravel", "FastAPI", "NestJS", "Node.js"],
+  frontend: ["React"],
+  databases: ["PostgreSQL", "MySQL", "MongoDB"],
+  workflow: ["Git", "Docker", "CI/CD", "Agile/Scrum"],
+};
+```
+
+## 🛠️ Tech Stack
+
 <div align="center">
-<p><b>Let's connect on <a href="https://www.linkedin.com/in/nouh-zennane-202472350/">LinkedIn</a></b></p>
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=php,js,ts,python,go,dart" alt="PHP, JavaScript, TypeScript, Python, Go, Dart" />
+
+**Frameworks and Runtimes**
+
+<img src="https://skillicons.dev/icons?i=symfony,laravel,fastapi,nestjs,nodejs,react" alt="Symfony, Laravel, FastAPI, NestJS, Node.js, React" />
+
+**Databases and Tools**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git" alt="PostgreSQL, MySQL, MongoDB, Docker, Git" />
+
+**Practices**
+
+![CI/CD](https://img.shields.io/badge/CI%2FCD-6366F1?style=for-the-badge)
+![Agile/Scrum](https://img.shields.io/badge/Agile%2FScrum-06B6D4?style=for-the-badge)
+
+</div>
+
+## 🚀 Featured Project
+
+### 🔔 [NotifyMe](https://github.com/zennouh/NotifyMe)
+
+A REST API for real-time user notifications.
+
+| Highlight | How it works |
+| --- | --- |
+| 🔐 Security | JWT authentication and ownership checks with Symfony voters |
+| ⚡ Async processing | Symfony Messenger with Redis |
+| 📡 Real time | Private updates through Mercure (Server-Sent Events) |
+| 🧪 Testing | Functional tests with PHPUnit |
+
+`Symfony` `PHP` `PostgreSQL` `Redis` `Mercure` `Docker`
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zennouh&theme=tokyonight" width="100%" alt="Nouh's GitHub contribution summary" />
+
+<img src="https://streak-stats.demolab.com?user=zennouh&theme=tokyonight&hide_border=true" alt="Nouh's GitHub contribution streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for visiting! Feel free to reach out.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=100&section=footer" width="100%" alt="" />
+
 </div>
