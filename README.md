@@ -1,85 +1,57 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=220&section=header&text=Nouh%20Zennane&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Nouh Zennane, Software Developer" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=6366F1&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Nouh+%F0%9F%91%8B;Building+web+apps+and+REST+APIs;Backend+and+Frontend+development" alt="Hi there, I'm Nouh. I build web apps and REST APIs." />
-
-<br />
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nouh-zennane-202472350/)
-![Profile views](https://komarev.com/ghpvc/?username=zennouh&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS)
-
+Nouh Zennane
+Full Stack & AI Developer
+I build web applications, REST APIs and AI solutions —<br/>
+from microservices architecture to Machine Learning in production.
+<br/>
+<a href="https://www.linkedin.com/in/nouh-zennane-202472350/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=F97316" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/Marrakech%2C%20Morocco-111111?style=flat-square&logo=googlemaps&logoColor=F97316" alt="Marrakech, Morocco" />
+<img src="https://img.shields.io/badge/Open%20to-CDI%20%2F%20CDD-F97316?style=flat-square" alt="Open to CDI / CDD" />
 </div>
 
----
-
-## 👨‍💻 About Me
-
-```ts
-const nouh = {
-  name: "Nouh Zennane",
-  role: "Software Developer",
-  backend: ["Symfony", "Laravel", "FastAPI", "NestJS", "Node.js"],
-  frontend: ["React"],
-  databases: ["PostgreSQL", "MySQL", "MongoDB"],
-  workflow: ["Git", "Docker", "CI/CD", "Agile/Scrum"],
-};
-```
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=php,js,ts,python,go,dart" alt="PHP, JavaScript, TypeScript, Python, Go, Dart" />
-
-**Frameworks and Runtimes**
-
-<img src="https://skillicons.dev/icons?i=symfony,laravel,fastapi,nestjs,nodejs,react" alt="Symfony, Laravel, FastAPI, NestJS, Node.js, React" />
-
-**Databases and Tools**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git" alt="PostgreSQL, MySQL, MongoDB, Docker, Git" />
-
-**Practices**
-
-![CI/CD](https://img.shields.io/badge/CI%2FCD-6366F1?style=for-the-badge)
-![Agile/Scrum](https://img.shields.io/badge/Agile%2FScrum-06B6D4?style=for-the-badge)
-
-</div>
-
-## 🚀 Featured Project
-
-### 🔔 [NotifyMe](https://github.com/zennouh/NotifyMe)
-
-A REST API for real-time user notifications.
-
-| Highlight | How it works |
-| --- | --- |
-| 🔐 Security | JWT authentication and ownership checks with Symfony voters |
-| ⚡ Async processing | Symfony Messenger with Redis |
-| 📡 Real time | Private updates through Mercure (Server-Sent Events) |
-| 🧪 Testing | Functional tests with PHPUnit |
-
-`Symfony` `PHP` `PostgreSQL` `Redis` `Mercure` `Docker`
-
-## 📊 GitHub Activity
+About
+🎓 Training in Web Development & AI at YouCode UM6P
+🧩 Focused on modern web technologies, microservices and API design
+🤖 Bringing Machine Learning and RAG into real products
+🔭 Currently building DroitMaroc, a Moroccan legal assistant based on official sources
+💼 Looking for a CDI / CDD opportunity in Marrakech
+🗣️ Arabic (native) · French · English
+Tech Stack
+Languages
+<img src="https://skillicons.dev/icons?i=php,python,go,js,ts,c,dart" alt="PHP, Python, Golang, JavaScript, TypeScript, C, Dart" />
+Backend
+<img src="https://skillicons.dev/icons?i=laravel,symfony,nodejs,nestjs,fastapi" alt="Laravel, Symfony, Node.js, NestJS, FastAPI" />
+Frontend & Mobile
+<img src="https://skillicons.dev/icons?i=react,tailwind,flutter" alt="React, Tailwind CSS, Flutter" />
+Data & Machine Learning
+<img src="https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=F97316" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=F97316" alt="NumPy" />
+<img src="https://img.shields.io/badge/Matplotlib-111111?style=flat-square" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Seaborn-111111?style=flat-square" alt="Seaborn" />
+<img src="https://img.shields.io/badge/Scikit--learn-111111?style=flat-square&logo=scikitlearn&logoColor=F97316" alt="Scikit-learn" />
+Databases
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" alt="MySQL, PostgreSQL, MongoDB, Redis" />
+DevOps & Tools
+<img src="https://skillicons.dev/icons?i=docker,git,github,jira" alt="Docker, Git, GitHub, Jira" />
+<img src="https://img.shields.io/badge/CI%2FCD-111111?style=flat-square" alt="CI/CD" />
+<img src="https://img.shields.io/badge/UML-111111?style=flat-square" alt="UML" />
+<img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-111111?style=flat-square" alt="Agile / Scrum" />
+Projects
+🔔 NotifyMe — Real-time notifications platform with JWT authentication, ownership checks (Symfony voters), async processing (Messenger + Redis), real-time updates (Mercure) and PHPUnit functional tests.
+Symfony PostgreSQL Redis Mercure Docker
+🌐 API Gateway & Microservices — API Gateway with route management via Redis, service discovery with Consul, and a Symfony REST API simulating communication between microservices.
+Golang Redis Consul Symfony
+💜 MomCare — Platform supporting women in balancing professional and personal life: job search, babysitter booking, and a community space for exchange and mutual support.
+Symfony React Laravel NestJS
+🚚 SmartTawsile — Smart delivery management system for Morocco: reliable parcel tracking, optimised driver assignment, and an intelligent chatbot for client communication.
+FastAPI AI Chatbot
+⚡ Smart Energy Forecasting — System forecasting electricity consumption to anticipate energy needs and support better decision-making with Machine Learning and Azure cloud.
+Python Azure ML Machine Learning
+🧠 StudentHealth — Data analysis and Machine Learning model identifying risk factors and predicting psychological risks among students.
+Python Scikit-learn Data Analysis
+⚖️ DroitMaroc (in progress) — Moroccan legal assistant (RAG) answering in natural language from official legal sources, with references to the governing laws. It supports legal research; it does not replace a lawyer.
+Python RAG NLP Legal Tech
 
 <div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zennouh&theme=tokyonight" width="100%" alt="Nouh's GitHub contribution summary" />
-
-<img src="https://streak-stats.demolab.com?user=zennouh&theme=tokyonight&hide_border=true" alt="Nouh's GitHub contribution streak" />
-
-</div>
-
----
-
-<div align="center">
-
-**Thanks for visiting! Feel free to reach out.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=100&section=footer" width="100%" alt="" />
-
+Let's connect on LinkedIn
 </div>
